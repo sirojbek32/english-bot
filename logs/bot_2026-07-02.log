@@ -1,0 +1,219 @@
+2026-07-02 19:45:58 | INFO     | __main__:main:125 - Starting bot initialization...
+2026-07-02 19:45:58 | INFO     | __main__:seed_data:30 - Seeding database with initial lessons, quizzes, and achievements...
+2026-07-02 19:45:58 | INFO     | __main__:seed_data:119 - Seeding completed successfully.
+2026-07-02 19:45:59 | INFO     | __main__:main:153 - Bot is starting polling...
+2026-07-02 19:51:04 | INFO     | __main__:main:125 - Starting bot initialization...
+2026-07-02 19:51:04 | INFO     | __main__:seed_data:27 - Database is already seeded.
+2026-07-02 19:51:07 | INFO     | __main__:main:153 - Bot is starting polling...
+2026-07-02 19:58:44 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 19:58:44 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 19:58:44 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 19:58:44 | INFO     | __main__:main:125 - Starting bot initialization...
+2026-07-02 19:58:44 | INFO     | __main__:seed_data:27 - Database is already seeded.
+2026-07-02 19:58:45 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 19:58:45 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 19:58:45 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 19:58:45 | INFO     | __main__:main:153 - Bot is starting polling...
+2026-07-02 20:05:07 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:05:07 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:05:07 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:05:07 | INFO     | __main__:main:125 - Starting bot initialization...
+2026-07-02 20:05:07 | INFO     | __main__:seed_data:27 - Database is already seeded.
+2026-07-02 20:05:10 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:05:10 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:05:10 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:05:10 | INFO     | __main__:main:153 - Bot is starting polling...
+2026-07-02 20:05:54 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:05:54 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:05:54 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:09:13 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:09:13 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:09:13 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:09:13 | INFO     | __main__:main:125 - Starting bot initialization...
+2026-07-02 20:09:13 | INFO     | __main__:seed_data:27 - Database is already seeded.
+2026-07-02 20:09:14 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:09:14 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:09:14 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:09:14 | INFO     | __main__:main:153 - Bot is starting polling...
+2026-07-02 20:09:38 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:09:38 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:09:38 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:13:22 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:13:22 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:13:22 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:13:22 | INFO     | __main__:main:125 - Starting bot initialization...
+2026-07-02 20:13:22 | INFO     | __main__:seed_data:27 - Database is already seeded.
+2026-07-02 20:13:23 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:13:23 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:13:23 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:13:23 | INFO     | __main__:main:153 - Bot is starting polling...
+2026-07-02 20:13:48 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:13:48 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:13:48 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:18:42 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:18:42 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:18:42 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:18:42 | INFO     | __main__:main:125 - Starting bot initialization...
+2026-07-02 20:18:42 | INFO     | __main__:seed_data:27 - Database is already seeded.
+2026-07-02 20:18:43 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:18:43 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:18:43 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:18:43 | INFO     | __main__:main:156 - Bot is starting polling...
+2026-07-02 20:19:09 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:19:09 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:19:09 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:24:57 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:24:57 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:24:57 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:24:57 | INFO     | __main__:main:125 - Starting bot initialization...
+2026-07-02 20:24:57 | INFO     | __main__:seed_data:27 - Database is already seeded.
+2026-07-02 20:24:57 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:24:57 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:24:57 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:24:57 | INFO     | __main__:main:154 - Bot is starting polling...
+2026-07-02 20:25:01 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:25:07 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:25:12 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:51:11 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:51:12 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:51:16 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:51:20 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:51:29 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:51:43 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:12 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:14 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:18 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:19 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:21 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:22 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:23 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:26 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:35 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:38 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:42 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:47 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:51 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:52 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:54 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:54 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:55 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:52:57 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:53:02 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:53:03 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:53:05 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:53:08 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:53:15 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 20:54:14 | DEBUG    | middlewares.ban_check_middleware:__call__:43 - BanCheck ❌ tg=8937423535 → DB da yo'q
+2026-07-02 20:54:16 | DEBUG    | middlewares.ban_check_middleware:__call__:43 - BanCheck ❌ tg=8937423535 → DB da yo'q
+2026-07-02 20:54:24 | DEBUG    | middlewares.ban_check_middleware:__call__:43 - BanCheck ❌ tg=8937423535 → DB da yo'q
+2026-07-02 20:54:27 | DEBUG    | middlewares.ban_check_middleware:__call__:43 - BanCheck ❌ tg=8937423535 → DB da yo'q
+2026-07-02 20:54:31 | DEBUG    | middlewares.ban_check_middleware:__call__:43 - BanCheck ❌ tg=8937423535 → DB da yo'q
+2026-07-02 20:54:35 | DEBUG    | middlewares.ban_check_middleware:__call__:43 - BanCheck ❌ tg=8937423535 → DB da yo'q
+2026-07-02 20:54:38 | DEBUG    | middlewares.ban_check_middleware:__call__:43 - BanCheck ❌ tg=8937423535 → DB da yo'q
+2026-07-02 20:54:42 | DEBUG    | middlewares.ban_check_middleware:__call__:43 - BanCheck ❌ tg=8937423535 → DB da yo'q
+2026-07-02 20:54:49 | DEBUG    | middlewares.ban_check_middleware:__call__:43 - BanCheck ❌ tg=8937423535 → DB da yo'q
+2026-07-02 20:54:50 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 20:54:50 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 20:54:50 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 20:54:59 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:02:17 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 21:02:17 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 21:02:17 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 21:02:17 | INFO     | __main__:main:30 - Starting bot initialization...
+2026-07-02 21:02:18 | INFO     | database.seed:seed_all_levels:516 - Level A1 already seeded — skipping.
+2026-07-02 21:02:18 | INFO     | database.seed:seed_all_levels:516 - Level A2 already seeded — skipping.
+2026-07-02 21:02:18 | INFO     | database.seed:seed_all_levels:519 - Seeding level B1...
+2026-07-02 21:02:18 | INFO     | database.seed:seed_all_levels:590 - Level B1 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:02:18 | INFO     | database.seed:seed_all_levels:519 - Seeding level B2...
+2026-07-02 21:02:18 | INFO     | database.seed:seed_all_levels:590 - Level B2 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:02:18 | INFO     | database.seed:seed_all_levels:519 - Seeding level C1...
+2026-07-02 21:02:18 | INFO     | database.seed:seed_all_levels:590 - Level C1 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:02:21 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 21:02:21 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 21:02:21 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 21:02:21 | INFO     | __main__:main:59 - Bot is starting polling...
+2026-07-02 21:02:51 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:02:54 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:03:01 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:03:05 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:06:40 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:06:41 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:06:44 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:06:54 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:06:55 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:06:55 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:07:06 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:07:06 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:12:10 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:12:13 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:12:19 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:12:21 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:12:22 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:24:08 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 21:24:08 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 21:24:08 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 21:24:08 | INFO     | __main__:main:30 - Starting bot initialization...
+2026-07-02 21:24:08 | INFO     | database.seed:seed_all_levels:512 - Eski darslar, quizlar, questlar va progress ma'lumotlarini o'chirmoqdamiz...
+2026-07-02 21:24:08 | INFO     | database.seed:seed_all_levels:524 - Seeding level A1...
+2026-07-02 21:24:08 | INFO     | database.seed:seed_all_levels:595 - Level A1 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:24:08 | INFO     | database.seed:seed_all_levels:524 - Seeding level A2...
+2026-07-02 21:24:08 | INFO     | database.seed:seed_all_levels:595 - Level A2 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:24:08 | INFO     | database.seed:seed_all_levels:524 - Seeding level B1...
+2026-07-02 21:24:08 | INFO     | database.seed:seed_all_levels:595 - Level B1 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:24:08 | INFO     | database.seed:seed_all_levels:524 - Seeding level B2...
+2026-07-02 21:24:08 | INFO     | database.seed:seed_all_levels:595 - Level B2 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:24:08 | INFO     | database.seed:seed_all_levels:524 - Seeding level C1...
+2026-07-02 21:24:09 | INFO     | database.seed:seed_all_levels:595 - Level C1 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:24:09 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 21:24:09 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 21:24:09 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 21:24:09 | INFO     | __main__:main:59 - Bot is starting polling...
+2026-07-02 21:25:33 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:25:37 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:25:39 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:25:43 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:26:57 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:27:03 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:27:25 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:27:29 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:27:34 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:36:20 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 21:36:20 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 21:36:20 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 21:36:20 | INFO     | __main__:main:30 - Starting bot initialization...
+2026-07-02 21:36:20 | INFO     | database.seed:seed_all_levels:512 - Eski darslar, quizlar, questlar va progress ma'lumotlarini o'chirmoqdamiz...
+2026-07-02 21:36:20 | INFO     | database.seed:seed_all_levels:524 - Seeding level A1...
+2026-07-02 21:36:21 | INFO     | database.seed:seed_all_levels:595 - Level A1 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:36:21 | INFO     | database.seed:seed_all_levels:524 - Seeding level A2...
+2026-07-02 21:36:21 | INFO     | database.seed:seed_all_levels:595 - Level A2 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:36:21 | INFO     | database.seed:seed_all_levels:524 - Seeding level B1...
+2026-07-02 21:36:21 | INFO     | database.seed:seed_all_levels:595 - Level B1 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:36:21 | INFO     | database.seed:seed_all_levels:524 - Seeding level B2...
+2026-07-02 21:36:21 | INFO     | database.seed:seed_all_levels:595 - Level B2 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:36:21 | INFO     | database.seed:seed_all_levels:524 - Seeding level C1...
+2026-07-02 21:36:21 | INFO     | database.seed:seed_all_levels:595 - Level C1 seeded: 3 lessons, 1 quest. ✅
+2026-07-02 21:36:24 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded uz translations (41 keys)
+2026-07-02 21:36:24 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded ru translations (41 keys)
+2026-07-02 21:36:24 | INFO     | middlewares.i18n_middleware:load_translations:28 - Loaded en translations (41 keys)
+2026-07-02 21:36:24 | INFO     | __main__:main:59 - Bot is starting polling...
+2026-07-02 21:36:31 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:36:33 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:36:35 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:36:54 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:37:00 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:37:06 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:37:11 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:37:14 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:37:25 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=8937423535 → DB user id=2 (jahon)
+2026-07-02 21:37:57 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 21:38:18 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 21:38:34 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 21:38:37 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 21:38:42 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 21:38:55 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 21:38:59 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 21:39:12 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 21:39:16 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 21:39:27 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 21:39:47 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
+2026-07-02 21:39:49 | DEBUG    | middlewares.ban_check_middleware:__call__:41 - BanCheck ✅ tg=7594379924 → DB user id=1 (siroj)
